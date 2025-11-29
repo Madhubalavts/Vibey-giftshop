@@ -1,0 +1,156 @@
+/* --- MAIN CONTAINER --- */
+.section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* --- IMAGE COLLAGE --- */
+.image-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border: 1px solid #ddd;
+}
+
+.image-row img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* --- CONTENT WRAPPER --- */
+.content-wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+/* --- TEXT CONTENT --- */
+.left-content {
+    width: 60%;
+}
+
+.left-content h2 {
+    color: #d38c00;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.left-content p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.left-content a {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* --- CATEGORY BOX --- */
+.category-box {
+    width: 30%;
+    background: #f3c623;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.category-box h3 {
+    margin-top: 0;
+}
+
+.category-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.category-box li {
+    margin-bottom: 10px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+    .content-wrap {
+        flex-direction: column;
+    }
+    .left-content, .category-box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .image-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .image-row img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 400px) {
+    .image-row {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .image-row img {
+        height: 160px;
+    }
+}
+.container {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+/* MAIN GRID */
+.blog-grid {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1.5fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* IMAGE STYLE */
+.blog-img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* LEFT COLUMN */
+.left-post h4 {
+    margin: 10px 0;
+    color: #d99200;
+    font-size: 16px;
+}
+
+.left-post p {
+    line-height: 1.6;
+    color: #444;
+}
+
+.left-post a {
+    color: #000;
+    font-weight: bold;
+}
+
+/* RIGHT SIDEBAR */
+.sidebar h3 {
+    color: #d99200;
+}
+
+.sidebar .post-item {
+    margin-bottom: 15px;
+}
+
+.sidebar .post-item p {
+    margin: 3px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
